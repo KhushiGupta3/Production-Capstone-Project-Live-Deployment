@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Login Section -->
+    <section id="loginSection" class="login-section">
+        <div class="login-box">
+            <h1>Task Manager</h1>
+            <h2>Login</h2>
+
+            <form id="loginForm">
+                <label for="username">Username</label>
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter username"
+                    required
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter password"
+                    required
+                >
+
+                <button type="submit">Login</button>
+            </form>
+
+            <p id="loginMessage"></p>
+        </div>
+    </section>
+
+
+    <!-- Task Manager Section -->
+    <div id="appSection" class="app-section">
+
+        <header>
+            <div>
+                <h1>Task Manager</h1>
+                <p>Manage your daily tasks easily</p>
+            </div>
+
+            <button id="logoutButton">Logout</button>
+        </header>
+
+        <main>
+
+            <section class="task-form">
+                <h2>Add New Task</h2>
+                <div class="task-stats">
+    <p>Total Tasks: <span id="totalTasks">0</span></p>
+    <p>Completed: <span id="completedTasks">0</span></p>
+    <p>Pending: <span id="pendingTasks">0</span></p>
+</div>
+
+                <form id="taskForm">
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="Enter your task"
+                        required
+                    >
+
+                    <button type="submit">Add Task</button>
+                </form>
+            </section>
+
+            <section class="tasks-section">
+                <h2>My Tasks</h2>
+
+                <ul id="taskList">
+                    <!-- Tasks will appear here -->
+                </ul>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
